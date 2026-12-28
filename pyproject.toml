@@ -1,0 +1,13 @@
+[project]
+name = "week-11-rag"
+version = "0.1.0"
+description = "Week 11 hands-on: build a small RAG"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "sentence-transformers",
+    "pypdf",
+    "requests",
+    "chromadb",
+    "ipykernel",
+]
